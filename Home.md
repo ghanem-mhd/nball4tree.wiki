@@ -1,3 +1,4 @@
+# NBalls Visualization
 The [Jupyter notebook](https://github.com/ghanem-mhd/nball4tree/blob/master/visualization/interactive_vis.ipynb) will guide you through the process of visualization balls in high dimensions. The process consists of three steps:
 
 1. [Generating Nballs](#Generating-Nballs)
